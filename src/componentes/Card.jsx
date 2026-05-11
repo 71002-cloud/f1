@@ -1,4 +1,4 @@
-export default function Playercard(props) {
+export default function Card(props) {
 
     console.log(props.img)
 
@@ -16,13 +16,13 @@ export default function Playercard(props) {
     }
 
     return (
-        <div className="player-card" style={cardStyles}>
+        <div className="card" style={cardStyles}>
             <div style={imgConStyles}>
                 <div className="img-div" style={imgStyles}/>
             </div>
             <div>
-                <p className="bold">{props.name}</p>
-                <p>{props.team}</p>
+                <p className="bold">{props.top}</p>
+                <p>{props.bottom}</p>
             </div>
         </div>
     )
